@@ -1,0 +1,38 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.dylib
+*.so
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+compile_commands.json
+Makefile
+
+# Compiled binary
+whisperCLI
+
+# Model weights (archivos grandes, se descargan en tiempo de ejecución)
+models/*.bin
+models/*.gguf
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.cache/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code internal
+.claude/

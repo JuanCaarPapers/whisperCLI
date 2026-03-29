@@ -1,0 +1,16 @@
+[submodule "extern/whisper.cpp"]
+	path = extern/whisper.cpp
+	url = https://github.com/ggerganov/whisper.cpp.git
+	branch = master
+[submodule "extern/ftxui"]
+	path = extern/ftxui
+	url = https://github.com/ArthurSonzogni/FTXUI.git
+	branch = main
+[submodule "extern/CLI11"]
+	path = extern/CLI11
+	url = https://github.com/CLIUtils/CLI11.git
+	branch = main
+[submodule "extern/miniaudio"]
+	path = extern/miniaudio
+	url = https://github.com/mackron/miniaudio.git
+	branch = master
